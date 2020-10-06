@@ -1,2 +1,2 @@
 # Welcome to the iRLeagueManager wiki!
-There is nothing here yet. But that will change soon...
+New to the Project? Check ou the [First Steps](https://github.com/SSchulze1989/iRLeagueManager/wiki/First-Steps)
