@@ -1,6 +1,6 @@
 # Create Review
 1. Navigate to "Incidents" Page on the left menu
-2. Click on "Add-Review" button in the corner<br/><img src="https://user-images.githubusercontent.com/57634354/97449153-ace96180-1931-11eb-9a38-b8bcbf839e9c.png" width="400" />
+2. Click on "Add-Review" button in the corner<br/><img src="images/incidents_1.png" width="400" />
 3. Fill out the required fields and click save<br/><img src="https://user-images.githubusercontent.com/57634354/97450451-0dc56980-1933-11eb-8165-76392bbde620.png" width="400"/>
 4. Finish with clicking on "Save"
 
